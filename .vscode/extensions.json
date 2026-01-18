@@ -1,0 +1,38 @@
+{
+  "recommendations": [
+    // Python/Django
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-python.black-formatter",
+    "charliermarsh.ruff",
+    "batisteo.vscode-django",
+
+    // TypeScript/React
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "dsznajder.es7-react-js-snippets",
+    "bradlc.vscode-tailwindcss",
+    "styled-components.vscode-styled-components",
+    "formulahendry.auto-rename-tag",
+
+    // Docker & Databases
+    "ms-azuretools.vscode-docker",
+    "mongodb.mongodb-vscode",
+    "cweijan.vscode-database-client2",
+    "redhat.vscode-yaml",
+
+    // Productivity
+    "eamodio.gitlens",
+    "pkief.material-icon-theme",
+    "usernamehw.errorlens",
+    "christian-kohler.path-intellisense",
+    "mikestead.dotenv",
+    "humao.rest-client",
+
+    // Code Suggestions & Spelling
+    "streetsidesoftware.code-spell-checker",
+    "visualstudioexptteam.vscodeintellicode",
+    "tabnine.tabnine-vscode"
+  ]
+}
