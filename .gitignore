@@ -47,6 +47,7 @@ frontend/dist/
 *.swo
 *~
 .DS_Store
+CLAUDE.md
 
 # Testing
 .coverage
